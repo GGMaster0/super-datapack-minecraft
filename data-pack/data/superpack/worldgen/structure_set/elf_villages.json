@@ -1,0 +1,1 @@
+{"structures": [{"structure": "superpack:elf_village", "weight": 100}], "placement": {"frequency": 0.01, "exclusion_zone": {"other_set": "minecraft:villages", "chunk_count": 10}, "salt": 12897, "spacing": 34, "separation": 5, "type": "minecraft:random_spread"}}

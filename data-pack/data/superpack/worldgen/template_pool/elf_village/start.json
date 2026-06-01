@@ -1,0 +1,1 @@
+{"name": "superpack:elf_village/start", "description": "Início de vila élfica", "fallback": "minecraft:empty", "elements": [{"weight": 100, "element": {"element_type": "minecraft:single_pool_element", "location": "superpack:elf_village/house_1", "processors": "superpack:elf_processor"}}]}

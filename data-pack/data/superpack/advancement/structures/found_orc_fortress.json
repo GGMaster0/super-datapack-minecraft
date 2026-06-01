@@ -1,0 +1,1 @@
+{"display": {"icon": {"item": "minecraft:gold_ingot"}, "title": "Guerreiro Destemido", "description": "Encontre uma Fortaleza Orca", "frame": "goal", "show_toast": true}, "criteria": {"fortress": {"trigger": "minecraft:impossible"}}, "requirements": [["fortress"]]}

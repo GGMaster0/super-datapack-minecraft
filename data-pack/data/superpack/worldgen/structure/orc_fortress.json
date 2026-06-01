@@ -1,0 +1,1 @@
+{"type": "minecraft:jigsaw", "biomes": ["#minecraft:is_badlands"], "spawns": [], "terrain_adaptation": "beard_thin", "projectiles": "keep", "max_distance_from_center": 100, "start_pool": "superpack:orc_fortress/start", "start_height": {"absolute": 64}, "start_jigsaw_name": "orc_base", "size": 6, "use_expansion_hack": false}

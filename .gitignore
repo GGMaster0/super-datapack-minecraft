@@ -1,0 +1,5 @@
+*.nbt
+*.schematic
+.DS_Store
+node_modules/
+*.log

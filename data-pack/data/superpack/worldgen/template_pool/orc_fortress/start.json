@@ -1,0 +1,1 @@
+{"name": "superpack:orc_fortress/start", "description": "Início de fortaleza orca", "fallback": "minecraft:empty", "elements": [{"weight": 100, "element": {"element_type": "minecraft:single_pool_element", "location": "superpack:orc_fortress/arena", "processors": "superpack:orc_processor"}}]}

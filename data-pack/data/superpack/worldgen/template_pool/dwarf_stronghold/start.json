@@ -1,0 +1,1 @@
+{"name": "superpack:dwarf_stronghold/start", "description": "Início de fortaleza anã", "fallback": "minecraft:empty", "elements": [{"weight": 100, "element": {"element_type": "minecraft:single_pool_element", "location": "superpack:dwarf_stronghold/hall_main", "processors": "superpack:dwarf_processor"}}]}

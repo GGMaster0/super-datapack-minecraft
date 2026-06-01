@@ -1,0 +1,1 @@
+{"display": {"icon": {"item": "minecraft:emerald"}, "title": "Descobridor de Vilas", "description": "Encontre uma Vila Élfica", "frame": "goal", "show_toast": true}, "criteria": {"village": {"trigger": "minecraft:impossible"}}, "requirements": [["village"]]}

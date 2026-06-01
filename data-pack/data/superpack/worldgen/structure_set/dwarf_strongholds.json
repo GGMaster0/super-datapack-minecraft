@@ -1,0 +1,1 @@
+{"structures": [{"structure": "superpack:dwarf_stronghold", "weight": 100}], "placement": {"frequency": 0.005, "exclusion_zone": {"other_set": "minecraft:villages", "chunk_count": 20}, "salt": 52341, "spacing": 50, "separation": 10, "type": "minecraft:random_spread"}}

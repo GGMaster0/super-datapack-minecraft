@@ -1,0 +1,1 @@
+{"type": "minecraft:jigsaw", "biomes": ["#minecraft:is_mountain"], "spawns": [], "terrain_adaptation": "beard_thin", "projectiles": "keep", "max_distance_from_center": 120, "start_pool": "superpack:dwarf_stronghold/start", "start_height": {"absolute": 32}, "start_jigsaw_name": "dwarf_base", "size": 10, "use_expansion_hack": false}

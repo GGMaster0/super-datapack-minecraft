@@ -1,0 +1,1 @@
+{"structures": [{"structure": "superpack:orc_fortress", "weight": 100}], "placement": {"frequency": 0.007, "exclusion_zone": {"other_set": "minecraft:villages", "chunk_count": 15}, "salt": 78912, "spacing": 40, "separation": 8, "type": "minecraft:random_spread"}}

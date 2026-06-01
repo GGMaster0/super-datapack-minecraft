@@ -1,0 +1,1 @@
+{"name": "superpack:human_settlement/start", "description": "Início de aldeia humana", "fallback": "minecraft:empty", "elements": [{"weight": 100, "element": {"element_type": "minecraft:single_pool_element", "location": "superpack:human_settlement/house_1", "processors": "superpack:human_processor"}}]}

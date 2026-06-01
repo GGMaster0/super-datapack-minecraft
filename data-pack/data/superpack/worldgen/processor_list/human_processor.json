@@ -1,0 +1,1 @@
+{"processors": [{"processor_type": "minecraft:rule", "rules": [{"location_predicate": "minecraft:any", "block_predicate": {"predicate_type": "minecraft:random_block_match", "block": "minecraft:oak_log", "probability": 0.15}, "success_target": "minecraft:spruce_log"}]}]}

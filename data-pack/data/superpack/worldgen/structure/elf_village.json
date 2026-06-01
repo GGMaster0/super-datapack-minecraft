@@ -1,0 +1,1 @@
+{"type": "minecraft:jigsaw", "biomes": ["#minecraft:is_forest", "#minecraft:is_taiga"], "spawns": [], "terrain_adaptation": "beard_thin", "projectiles": "keep", "max_distance_from_center": 80, "start_pool": "superpack:elf_village/start", "start_height": {"absolute": 62}, "start_jigsaw_name": "elf_base", "size": 7, "use_expansion_hack": false}

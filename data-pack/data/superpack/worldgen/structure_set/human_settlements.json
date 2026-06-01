@@ -1,0 +1,1 @@
+{"structures": [{"structure": "superpack:human_settlement", "weight": 100}], "placement": {"frequency": 0.02, "exclusion_zone": {"other_set": "minecraft:villages", "chunk_count": 8}, "salt": 34567, "spacing": 28, "separation": 4, "type": "minecraft:random_spread"}}
